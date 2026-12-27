@@ -1,0 +1,5 @@
+:root{color-scheme:light dark}
+body{font:17px/1.7 -apple-system,"Apple SD Gothic Neo",system-ui,sans-serif;max-width:40rem;margin:0 auto;padding:3rem 1.25rem;color:#14202b;background:#eef1f3;word-break:keep-all}
+h1{font-size:2rem;line-height:1.25;margin:0 0 .5rem}h2{font-size:1.2rem;margin:2.2rem 0 .4rem}
+a{color:#0a6ebd}.soft{color:#56646f}hr{border:0;border-top:1px solid #d5dbe0;margin:3rem 0}
+@media(prefers-color-scheme:dark){body{color:#eef2f5;background:#0e1215}a{color:#84b6de}.soft{color:#a3afb8}hr{border-color:#333c44}}
